@@ -1,0 +1,13 @@
+<resources>
+    <dimen name="padding_screen">24dp</dimen>
+    <dimen name="padding_block">16dp</dimen>
+    <dimen name="avatar_size">120dp</dimen>
+
+    <dimen name="text_name">28sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_contact">16sp</dimen>
+
+    <dimen name="icon_size">20dp</dimen>
+    <dimen name="gap_small">8dp</dimen>
+    <dimen name="gap_medium">12dp</dimen>
+</resources>

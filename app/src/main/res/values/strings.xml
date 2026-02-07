@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">Lab1Mobile</string>
+    <string name="app_name">Business Card</string>
+
+    <string name="full_name">Abashev M.R.</string>
+    <string name="group_or_course">Group: B23-191-1zy</string>
+
+    <string name="contact_email">abashev.mars@gmail.com</string>
+
+    <string name="label_email">Email</string>
+
+    <string name="content_desc_logo">Android logo</string>
 </resources>
