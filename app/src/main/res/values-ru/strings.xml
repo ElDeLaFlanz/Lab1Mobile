@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Визитка</string>
+
+    <string name="full_name">Абашев М.Р.</string>
+    <string name="group_or_course">Группа: Б23-191-1зу</string>
+
+    <string name="contact_email">abashev.mars@gmail.com</string>
+
+    <string name="label_email">Почта</string>
+
+    <string name="content_desc_logo">Логотип</string>
+</resources>
